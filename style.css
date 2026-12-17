@@ -1,0 +1,63 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+body {
+    font-family: arial,sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+}
+header {
+    background-color: #0f172a;
+
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+}
+#home {
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+#about {
+    padding: 20px;
+    text-align: center;
+    line-height: 1.8;
+}
+#skills {
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+}
+#project {
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+}
+#education {
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+}
+#certification {
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+}
+#contact {
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+}
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
